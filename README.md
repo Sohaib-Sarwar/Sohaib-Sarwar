@@ -2,7 +2,7 @@
 
 # Muhammad Sohaib Sarwar
 
-### Software Engineering Student | MERN Stack Developer | AI Enthusiast
+### Software Engineer | AI & Full-Stack | LLMs · RAG · Fintech
 
 <p align="center">
   <a href="https://nust.edu.pk">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;AI+%26+Machine+Learning+Enthusiast;Blockchain+Developer;Problem+Solver+%26+Innovator" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+Full-Stack+Engineer;Shipping+LLM+products+(RAG%2C+multilingual);Production+software+for+US+clients" alt="Typing SVG" />
 </p>
 
 </div>
@@ -38,14 +38,15 @@ const sohaib = {
   role:        "Software Engineer @ 99 Technologies",
   based:       "Islamabad, Pakistan  ->  Remote with US Teams",
   education:   "BE Software Engineering · NUST SEECS · 2023 – 2027",
-  stack:       ["MERN", "Django", "FastAPI", "GCP", "Docker", "TensorFlow"],
-  focus:       "Cloud-native microservices · Distributed systems · QA",
-  building:    "TheraBuddy — AI-powered telehealth SaaS (US market)",
+  stack:       ["TypeScript", "Python", "React", "Django", "FastAPI", "Gemini API", "Docker"],
+  focus:       "LLM products · RAG & evaluation · Full-stack · QA",
+  shipped:     ["Fintraxa — AI money copilot", "Whysly — AI meeting assistant"],
+  building:    "Thryvena — AI-enabled autism support (FYP)",
   openTo:      ["Remote", "Hybrid", "FAANG", "Fintech", "HealthTech", "SaaS"]
 };
 ```
 
-Software Engineer at **99 Technologies** delivering enterprise software for US clients. Fast-tracked from intern to full-time engineer in **12 months**, shipping **2 live production platforms** serving **9+ US business locations** — cutting operational overhead by **55%** and lifting B2B/B2C engagement by **88%**. Independently gather client requirements via stakeholder meetings, manage Jira workflows, and ship full-stack features in remote Agile/Scrum environments.
+Software Engineer with **1.5+ years** at **99 Technologies** delivering enterprise software for US clients, shipping **2 live production platforms** serving **9+ US business locations** — cutting operational overhead by **55%** and lifting B2B/B2C engagement by **88%**. Builder of **2 public LLM products**: Fintraxa and Whysly. Independently gather client requirements via stakeholder meetings, manage Jira workflows, and ship full-stack features in remote Agile/Scrum environments.
 
 <br/>
 
@@ -97,23 +98,19 @@ Software Engineer at **99 Technologies** delivering enterprise software for US c
 
 ## Currently Building
 
-### TheraBuddy
-*AI-Enabled Autism Therapy Companion — Final Year Project sponsored by 99 Technologies & NUST*
+### Thryvena
+*AI-Enabled Autism Support Platform. Final Year Project supervised by 99 Technologies & NUST*
 
-Production-grade subscription-based telehealth SaaS targeting the US market, where a single ABA therapy session costs $500+. Subscription model designed to capture a share of the $2B+ US autism therapy market through accessible, AI-driven home therapy.
+Scoping an affordable, subscription-based AI therapy companion for the US market, where a single therapy session can cost **$500+**.
 
-- AI-powered interactive therapy modules for children with Autism Spectrum Disorder
-- NLP-driven conversational engine with adaptive interaction patterns
-- Progress tracking dashboards for therapists and parents
-- HIPAA-aligned data handling and multi-tenant cloud architecture
-- Offline-first child interaction modes for inconsistent connectivity
-- Production-grade SDLC with milestone-based delivery under joint industry-academic supervision
+- Built and deployed the **Next.js product site** as the business-facing foundation for the FYP proposal defense
+- Co-authoring a research paper on Autism Spectrum Disorder with **Prof. Ayesha Kanwal**
 
-**Stack:** `React Native` `TensorFlow` `NLP` `FastAPI` `Cloud Infrastructure`
+**Stack:** `Next.js` `React`
 
-[![Status: In Development](https://img.shields.io/badge/Status-In_Development-F59E0B?style=flat-square)](#)
-[![Market: $2B+ US](https://img.shields.io/badge/Market-%242B%2B_US-58A6FF?style=flat-square)](#)
-[![Sponsored](https://img.shields.io/badge/Sponsored-99_Technologies_%26_NUST-24292F?style=flat-square)](#)
+[![Product Site](https://img.shields.io/badge/Product_Site-qa.thryvena.com-24292F?style=flat-square&logo=nextdotjs&logoColor=white)](https://qa.thryvena.com/)
+[![Status: In Progress](https://img.shields.io/badge/Status-In_Progress-F59E0B?style=flat-square)](#)
+[![Supervised](https://img.shields.io/badge/Supervised-99_Technologies_%26_NUST-24292F?style=flat-square)](#)
 
 <br/>
 
@@ -171,25 +168,44 @@ Branch-aware invoice tracking and complaints management platform serving 9+ phys
 ---
 
 ### Fintraxa
-*Personal Finance & Investment Progressive Web App*
+*AI Money Copilot for Pakistan's Retail Investors*
 
-Full-featured PWA tracking income/expenses, mutual fund portfolios (MUFAP), and PSX stock holdings with live market data. Designed for the Pakistani investor market with built-in support for MUFAP funds and PSX equities.
+PSX shares, mutual funds, dividends, tax and spending in one ledger. Engines compute every figure exactly; the AI assistant, **Xyro**, explains them and is blocked if it invents a number.
 
-- **4 modules** — income/expense ledger, mutual funds, PSX stocks, aggregated portfolio
-- **520+ mutual funds** and **470+ PSX stocks** tracked with live NAV and price feeds
-- Supabase Auth with **Row-Level Security**, dark/light theming, offline service worker caching
-- Mobile-first glassmorphic UI with swipeable navigation and PWA installability
-- Deployed via **Docker + nginx + Railway** with environment-based build configuration
+- Architected a **RAG** finance assistant over pre-computed facts: intent detection retrieves only the matching records, and simple lookups are answered on-device with **zero model calls**
+- Eliminated hallucinated figures with decimal-exact engines and a unit-tested **grounding check** that rejects any AI sentence quoting a number it was not given
+- Shipped **Gemini vision** receipt scanning (photo/PDF to a validated transaction) and Search-grounded news with sources
+- Chose rules over LLMs where exactness matters: deterministic statement parsers for **5 asset managers** and a FIFO capital-gains engine matching a real NCCPL tax certificate **to the paisa**
+- Secured AI in production with server-side keys, per-user daily quotas, model fallback and Row-Level Security on every table; **350+ automated tests**; live data for **760 PSX instruments** and **580+ funds**
 
-**Stack:** `React 19` `Vite` `Material-UI v7` `Supabase` `TanStack Query` `Zustand` `Docker` `nginx`
+**Stack:** `React 19` `Supabase` `PostgreSQL` `Google Gemini` `Expo` `Vercel`
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/transfinancial/fintraxa)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-24292F?style=flat-square&logo=vercel&logoColor=white)](https://fintraxa.com)
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sohaib-Sarwar/Fintraxa)
+[![Live App](https://img.shields.io/badge/Live_App-fintraxa.vercel.app-24292F?style=flat-square&logo=vercel&logoColor=white)](https://fintraxa.vercel.app)
 
 ---
 
-### Fintraxa API
-*Pakistan Finance Data Microservices*
+### Whysly
+*Real-Time AI Meeting Assistant for Windows · Open Source · v1.0*
+
+Transcribes and translates calls live in **13 languages, including Urdu**, suggests replies grounded in a brief, and writes meeting notes with sensitive data masked on the device.
+
+- Built the real-time speech pipeline: dual-stream capture for speaker labels, energy-based **voice activity detection** with an adaptive noise floor, and a streaming parser that renders each line before the LLM finishes
+- Wrote language packs that tell close languages apart by vocabulary (**Urdu vs Hindi**, Shahmukhi vs Gurmukhi Punjabi), each written in its own script
+- Generates **schema-validated JSON** notes (summary, decisions, action items, risks, follow-up email) exported to PDF, Markdown and a Jira-ready CSV
+- Masks **PII** deterministically before storage (emails, phones, Luhn-checked card numbers, mod-97 IBANs); API keys encrypted with Windows DPAPI
+- Hardened reliability with key rotation, **3-tier model fallback** and hedged requests; CI runs the tests and publishes the installer on every release
+
+**Stack:** `Electron` `Node.js` `Google Gemini` `Next.js` `GitHub Actions`
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sohaib-Sarwar/whysly-2.0)
+[![Website](https://img.shields.io/badge/Website-whysly.vercel.app-24292F?style=flat-square&logo=vercel&logoColor=white)](https://whysly.vercel.app)
+[![Demo Video](https://img.shields.io/badge/Demo-Watch-EF4444?style=flat-square&logo=youtube&logoColor=white)](https://whysly.vercel.app/demo/whysly-demo.mp4)
+
+---
+
+### PSX–MUFAP Microservice
+*Pakistan Finance Data API*
 
 Split-service microservice architecture (FastAPI backend + nginx frontend) auto-scraping MUFAP and PSX data every 30 minutes. Serves a unified financial data API for Pakistani markets with sub-second response times.
 
@@ -275,17 +291,13 @@ Search engine with Python web crawler, inverted index construction, and TF-IDF r
 ---
 
 ### Snake AI
-*Reinforcement Learning Game Agent*
+*Supervised Learning vs. Deep Q-Network*
 
-Neural network agent playing Snake autonomously using deep Q-Learning. Built to explore reinforcement learning fundamentals and adaptive game-playing AI.
+Trained the same neural network two ways, supervised learning on recorded gameplay and **reinforcement learning (DQN)**, and compared training curves and performance in notebooks.
 
-- Neural network implemented with **Keras** and **TensorFlow** backend
-- **Q-Learning** algorithm for state-action value approximation and decision optimization
-- Real-time game state processing with feature extraction
-- Achieved autonomous gameplay with adaptive learning over training episodes
+**Stack:** `Python` `TensorFlow` `Keras` `Jupyter`
 
-**Stack:** `Python` `Keras` `TensorFlow` `NumPy` `Pygame` `Q-Learning`
-
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sohaib-Sarwar/sanke-ai-keras)
 [![Type: Deep Learning](https://img.shields.io/badge/Type-Deep_Learning-FF6F00?style=flat-square)](#)
 
 <br/>
@@ -335,7 +347,8 @@ Neural network agent playing Snake autonomously using deep Q-Learning. Built to 
 2026  ─────────┴─── Jan  ●  Software Engineer  (Full-time)
                            Owning EZ OMS + Greenloop for US enterprise clients
                            Leading QA across releases — zero critical defects
-                           Architecting TheraBuddy FYP (sponsored)
+                           Shipped Fintraxa + Whysly (LLM products)
+                           Building Thryvena FYP (supervised)
 ```
 
 <br/>
