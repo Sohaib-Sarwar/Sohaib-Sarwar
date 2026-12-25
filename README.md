@@ -40,13 +40,13 @@ const sohaib = {
   education:   "BE Software Engineering · NUST SEECS · 2023 – 2027",
   stack:       ["TypeScript", "Python", "React", "Django", "FastAPI", "Gemini API", "Docker"],
   focus:       "LLM products · RAG & evaluation · Full-stack · QA",
-  shipped:     ["Fintraxa — AI money copilot", "Whysly — AI meeting assistant"],
+  shipped:     ["Fintraxa — AI money copilot", "Whysly — AI meeting assistant", "Pobbo & Pals — talking 3D cartoon friends"],
   building:    "Thryvena — AI-enabled autism support (FYP)",
   openTo:      ["Remote", "Hybrid", "FAANG", "Fintech", "HealthTech", "SaaS"]
 };
 ```
 
-Software Engineer with **1.5+ years** at **99 Technologies** delivering enterprise software for US clients, shipping **2 live production platforms** serving **9+ US business locations** — cutting operational overhead by **55%** and lifting B2B/B2C engagement by **88%**. Builder of **2 public LLM products**: Fintraxa and Whysly. Independently gather client requirements via stakeholder meetings, manage Jira workflows, and ship full-stack features in remote Agile/Scrum environments.
+Software Engineer with **1.5+ years** at **99 Technologies** delivering enterprise software for US clients, shipping **2 live production platforms** serving **9+ US business locations** — cutting operational overhead by **55%** and lifting B2B/B2C engagement by **88%**. Builder of **3 public LLM products**: Fintraxa, Whysly and Pobbo & Pals. Independently gather client requirements via stakeholder meetings, manage Jira workflows, and ship full-stack features in remote Agile/Scrum environments.
 
 <br/>
 
@@ -164,6 +164,24 @@ Branch-aware invoice tracking and complaints management platform serving 9+ phys
      ═══════════════════════════════════════════════════════════════════ -->
 
 ## Featured Projects
+
+---
+
+### Pobbo & Pals
+*Talking 3D Cartoon Friends for Children · Open Source*
+
+An open-source LLM becomes three original characters that listen, answer out loud with moving lips and nine feelings, and have every sentence safety-checked before it is spoken.
+
+- First safety-checked sentence in a median **0.77 s** on the live site
+- **76 of 76** hard safety prompts answered safely, graded by a second open model
+- Speech recognition and speech run **on the device** in Web Workers on laptops
+- Falls back across **4 open models on 2 providers**; **207 unit tests** and **9 end-to-end tests**
+
+**Stack:** `Next.js` `TypeScript` `three.js` `Qwen 3.8` `Web Workers` `Vitest` `Playwright`
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sohaib-Sarwar/pobbo-and-pals)
+[![Live App](https://img.shields.io/badge/Live_App-pobbo--and--pals.vercel.app-24292F?style=flat-square&logo=vercel&logoColor=white)](https://pobbo-and-pals.vercel.app)
+[![Demo Video](https://img.shields.io/badge/Demo-Watch-24292F?style=flat-square)](https://pobbo-and-pals.vercel.app/film)
 
 ---
 
@@ -347,7 +365,7 @@ Trained the same neural network two ways, supervised learning on recorded gamepl
 2026  ─────────┴─── Jan  ●  Software Engineer  (Full-time)
                            Owning EZ OMS + Greenloop for US enterprise clients
                            Leading QA across releases — zero critical defects
-                           Shipped Fintraxa + Whysly (LLM products)
+                           Shipped Fintraxa, Whysly, Pobbo & Pals (LLM products)
                            Building Thryvena FYP (supervised)
 ```
 
