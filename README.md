@@ -46,7 +46,7 @@ const sohaib = {
 };
 ```
 
-Software Engineer with **1.5+ years** at **99 Technologies** delivering enterprise software for US clients, shipping **2 live production platforms** serving **9+ US business locations** — cutting operational overhead by **55%** and lifting B2B/B2C engagement by **88%**. Builder of **3 public LLM products**: Fintraxa, Whysly and Pobbo & Pals. Independently gather client requirements via stakeholder meetings, manage Jira workflows, and ship full-stack features in remote Agile/Scrum environments.
+Software Engineer with **1.5+ years** at **99 Technologies** delivering enterprise software for US clients, shipping **2 live production platforms**, one of them used by **9+ US branches** — cutting operational overhead by **55%** and lifting B2B/B2C engagement by **88%**. Builder of **3 public LLM products**: Fintraxa, Whysly and Pobbo & Pals. Independently gather client requirements via stakeholder meetings, manage Jira workflows, and ship full-stack features in remote Agile/Scrum environments.
 
 <br/>
 
@@ -194,7 +194,7 @@ PSX shares, mutual funds, dividends, tax and spending in one ledger. Engines com
 - Eliminated hallucinated figures with decimal-exact engines and a unit-tested **grounding check** that rejects any AI sentence quoting a number it was not given
 - Shipped **Gemini vision** receipt scanning (photo/PDF to a validated transaction) and Search-grounded news with sources
 - Chose rules over LLMs where exactness matters: deterministic statement parsers for **5 asset managers** and a FIFO capital-gains engine matching a real NCCPL tax certificate **to the paisa**
-- Secured AI in production with server-side keys, per-user daily quotas, model fallback and Row-Level Security on every table; **350+ automated tests**; live data for **760 PSX instruments** and **580+ funds**
+- Secured AI in production with server-side keys, per-user daily quotas, model fallback and Row-Level Security on every table; **350+ automated tests**; live data for **760 PSX instruments** and **595 funds** from [Nirkh](https://github.com/Sohaib-Sarwar/Nirkh)
 
 **Stack:** `React 19` `Supabase` `PostgreSQL` `Google Gemini` `Expo` `Vercel`
 
@@ -245,22 +245,22 @@ Transcribes and translates calls live in **13 languages, including Urdu**, sugge
 
 ---
 
-### PSX–MUFAP Microservice
-*Pakistan Finance Data API*
+### Nirkh
+*Pakistan's Market Prices, Open to All*
 
-Split-service microservice architecture (FastAPI backend + nginx frontend) auto-scraping MUFAP and PSX data every 30 minutes. Serves a unified financial data API for Pakistani markets with sub-second response times.
+Closing prices for every PSX listing and daily prices for mutual funds, on a fast website and a free JSON API. It also powers Fintraxa.
 
-- **990+ financial instruments** served from in-memory cache with **sub-50ms** response times
-- **20+ REST endpoints** with filtering, pagination, sorting, search, and Swagger auto-documentation
-- Multi-stage **Docker build** with GZip compression reducing JSON payloads by **~70%**
-- Auto-scraping background workers refresh data every 30 minutes without downtime
-- Health check endpoints, cache status monitoring, and graceful degradation under load
+- Serves **760 PSX listings**, **18 indices** and **595 mutual funds** from 25 fund companies, with no key and no sign-up
+- Validates every row before release, so a bad batch never replaces good prices
+- Runs on static JSON with no server to go down, scheduled by **Cloudflare Workers** and **GitHub Actions**
+- States in every response when the data was fetched and when it goes stale
+- Documents **31 endpoint types** and tests the parsers against saved copies of the real source pages
 
-**Stack:** `FastAPI` `BeautifulSoup4` `Pandas` `Docker` `nginx` `Python 3.12`
+**Stack:** `Python` `FastAPI` `React 19` `Cloudflare Workers` `GitHub Actions` `Docker`
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/transfinancial/PK-Finance-Microservices)
-[![Live API](https://img.shields.io/badge/Live_API-24292F?style=flat-square&logo=fastapi&logoColor=white)](https://api.fintraxa.com)
-[![Swagger Docs](https://img.shields.io/badge/Swagger_Docs-85EA2D?style=flat-square&logo=swagger&logoColor=black)](https://api.fintraxa.com/docs)
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sohaib-Sarwar/Nirkh)
+[![Website](https://img.shields.io/badge/Website-nirkh.vercel.app-24292F?style=flat-square&logo=vercel&logoColor=white)](https://nirkh.vercel.app)
+[![API Reference](https://img.shields.io/badge/API_Reference-0B4A35?style=flat-square)](https://nirkh.vercel.app/#/api)
 
 ---
 
