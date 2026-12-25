@@ -40,7 +40,7 @@ const sohaib = {
   education:   "BE Software Engineering · NUST SEECS · 2023 – 2027",
   stack:       ["TypeScript", "Python", "React", "Django", "FastAPI", "Gemini API", "Docker"],
   focus:       "LLM products · RAG & evaluation · Full-stack · QA",
-  shipped:     ["Fintraxa — AI money copilot", "Whysly — AI meeting assistant", "Pobbo & Pals — talking 3D cartoon friends"],
+  shipped:     ["Fintraxa — AI money copilot", "Whysly — AI meeting assistant", "Pobbo & Pals — talking 3D cartoon friends", "Vornex — self-custody remittance wallet"],
   building:    "Thryvena — AI-enabled autism support (FYP)",
   openTo:      ["Remote", "Hybrid", "FAANG", "Fintech", "HealthTech", "SaaS"]
 };
@@ -200,6 +200,28 @@ PSX shares, mutual funds, dividends, tax and spending in one ledger. Engines com
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sohaib-Sarwar/Fintraxa)
 [![Live App](https://img.shields.io/badge/Live_App-fintraxa.vercel.app-24292F?style=flat-square&logo=vercel&logoColor=white)](https://fintraxa.vercel.app)
+
+---
+
+### Vornex
+*Self-Custody Crypto Wallet for Sending Money Home · Open Source · Team of 3*
+
+[![Vornex cover](https://raw.githubusercontent.com/Sohaib-Sarwar/vornex/main/docs/art/cover.png)](https://vornex-wallet.vercel.app)
+
+An Android wallet that holds eight digital assets on six networks, sends straight from wallet to wallet, and keeps every key inside the phone. It runs on public test networks.
+
+- Sealed the key vault with **AES-256-GCM** under two locks: a PIN stretched with scrypt, and a key in the phone's security chip
+- Stopped **address-poisoning** scams with fixed rules that compare the full address offline
+- Wrote a **Solidity** escrow contract with no admin key, for people who have no wallet yet
+- Kept AI to drafting payments in English or Roman Urdu; it can never send money
+- **65 automated tests** across the wallet core, app and contract
+
+**Stack:** `React Native` `Expo` `TypeScript` `Solidity` `Hardhat` `viem` `Vercel`
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sohaib-Sarwar/vornex)
+[![Website](https://img.shields.io/badge/Website-vornex--wallet.vercel.app-24292F?style=flat-square&logo=vercel&logoColor=white)](https://vornex-wallet.vercel.app)
+[![Demo Video](https://img.shields.io/badge/Demo-Watch-24292F?style=flat-square)](https://vornex-wallet.vercel.app/#demo)
+[![Android App](https://img.shields.io/badge/Android_App-Download-24292F?style=flat-square&logo=android&logoColor=white)](https://vornex-wallet.vercel.app/download)
 
 ---
 
@@ -366,6 +388,7 @@ Trained the same neural network two ways, supervised learning on recorded gamepl
                            Owning EZ OMS + Greenloop for US enterprise clients
                            Leading QA across releases — zero critical defects
                            Shipped Fintraxa, Whysly, Pobbo & Pals (LLM products)
+                           Built Vornex, a self-custody crypto wallet (team of 3)
                            Building Thryvena FYP (supervised)
 ```
 
