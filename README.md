@@ -5,6 +5,9 @@
 ### Software Engineer | AI & Full-Stack | LLMs · RAG · Fintech
 
 <p align="center">
+  <a href="https://www.sohaib-sarwar.me">
+    <img src="https://img.shields.io/badge/Portfolio-sohaib--sarwar.me-E5131D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="https://nust.edu.pk">
     <img src="https://img.shields.io/badge/NUST-Islamabad-2c5f2d?style=for-the-badge&logoColor=white" alt="NUST"/>
   </a>
@@ -434,6 +437,9 @@ Trained the same neural network two ways, supervised learning on recorded gamepl
 ## Contact
 
 <p>
+  <a href="https://www.sohaib-sarwar.me">
+    <img src="https://img.shields.io/badge/Portfolio-sohaib--sarwar.me-E5131D?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/muhammadsohaibsarwar/">
     <img src="https://img.shields.io/badge/LinkedIn-Muhammad_Sohaib_Sarwar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
